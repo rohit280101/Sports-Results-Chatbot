@@ -1,0 +1,56 @@
+[
+  {
+    "sport_type": "football",
+    "stadium_location": "riverside arena",
+    "scorer_name": "Marco Levi",
+    "tournament_name": "City Cup",
+    "match_date": "2024-03-15",
+    "score": "3-1",
+    "result_summary": "Riverside Rovers beat Northern FC 3-1 at Riverside Arena. Marco Levi scored twice in the City Cup clash."
+  },
+  {
+    "sport_type": "football",
+    "stadium_location": "central park stadium",
+    "scorer_name": "Jay Okon",
+    "tournament_name": "Premier League",
+    "match_date": "2024-03-22",
+    "score": "2-2",
+    "result_summary": "Central City FC drew 2-2 with Eastside United at Central Park Stadium. Jay Okon equalised in stoppage time."
+  },
+  {
+    "sport_type": "basketball",
+    "stadium_location": "northside dome",
+    "scorer_name": "Dana Reeves",
+    "tournament_name": "National Basketball League",
+    "match_date": "2024-03-10",
+    "score": "98-87",
+    "result_summary": "Northside Dragons defeated the Valley Wolves 98-87 at Northside Dome. Dana Reeves top-scored with 34 points."
+  },
+  {
+    "sport_type": "basketball",
+    "stadium_location": "lakefront arena",
+    "scorer_name": "Sam Patel",
+    "tournament_name": "City Basketball Cup",
+    "match_date": "2024-03-18",
+    "score": "112-104",
+    "result_summary": "Lakefront Lions edged out the Hill Hawks 112-104 at Lakefront Arena. Sam Patel hit the game-winning three-pointer."
+  },
+  {
+    "sport_type": "tennis",
+    "stadium_location": "greenfield courts",
+    "scorer_name": "Elena Vasquez",
+    "tournament_name": "Spring Open",
+    "match_date": "2024-03-05",
+    "score": "6-3, 7-5",
+    "result_summary": "Elena Vasquez won the Spring Open semifinal 6-3, 7-5 at Greenfield Courts in a dominant two-set victory."
+  },
+  {
+    "sport_type": "tennis",
+    "stadium_location": "sunset club",
+    "scorer_name": "Finn Brauer",
+    "tournament_name": "Winter Championship",
+    "match_date": "2024-02-28",
+    "score": "4-6, 6-4, 7-6",
+    "result_summary": "Finn Brauer claimed the Winter Championship title 4-6, 6-4, 7-6 at Sunset Club after a thrilling final set tiebreak."
+  }
+]

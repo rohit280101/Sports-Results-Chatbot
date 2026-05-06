@@ -1,0 +1,27 @@
+# Rasa model files (large binaries)
+sports_chatbot/models/
+
+# Rasa cache
+sports_chatbot/.rasa/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

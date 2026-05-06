@@ -1,0 +1,97 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_result
+  - inform_sport
+  - inform_location
+  - inform_scorer
+  - inform_tournament
+  - inform_date
+  - ask_another
+  - out_of_scope
+
+entities:
+  - sport_type
+  - stadium_location
+  - scorer_name
+  - tournament_name
+  - match_date
+
+slots:
+  sport_type:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: sport_type
+  stadium_location:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: stadium_location
+  scorer_name:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: scorer_name
+  tournament_name:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: tournament_name
+  match_date:
+    type: text
+    influence_conversation: false
+    mappings:
+      - type: from_entity
+        entity: match_date
+
+forms:
+  result_form:
+    required_slots:
+      - sport_type
+      - stadium_location
+      - scorer_name
+
+responses:
+  utter_greet:
+    - text: "Hello! I can look up sports match results for you."
+    - text: "Hey there! Ask me about any match result."
+
+  utter_goodbye:
+    - text: "Goodbye! Come back anytime for more results."
+    - text: "See you later! Good luck with your sports queries."
+
+  utter_ask_sport_type:
+    - text: "Which sport are you asking about?"
+    - text: "What sport was this match? (e.g. football, basketball, tennis)"
+
+  utter_ask_stadium_location:
+    - text: "Which stadium or venue was the match held at?"
+    - text: "Where was the match played? Please give the stadium name."
+
+  utter_ask_scorer_name:
+    - text: "Who was the key scorer or player you'd like to look up?"
+    - text: "Can you give me the name of the scorer or main player?"
+
+  utter_ask_another:
+    - text: "Sure! Which sport and stadium should I search next?"
+
+  utter_out_of_scope:
+    - text: "Sorry, I can only help with sports match results."
+    - text: "That's outside what I can do — try asking about a match result!"
+
+  utter_default:
+    - text: "I didn't quite understand that. Try asking about a match result."
+
+actions:
+  - action_fetch_result
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

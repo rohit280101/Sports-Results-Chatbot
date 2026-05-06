@@ -1,0 +1,78 @@
+version: "3.1"
+
+stories:
+  - story: happy path - user provides all slots upfront
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: football
+      - intent: inform_location
+        entities:
+          - stadium_location: Riverside Arena
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Marco Levi
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: slot filling path - bot asks for missing slots one at a time
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: basketball
+      - intent: inform_location
+        entities:
+          - stadium_location: Northside Dome
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Dana Reeves
+      - active_loop: null
+      - action: action_fetch_result
+
+  - story: follow-up path - user asks for another result
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: tennis
+      - intent: inform_location
+        entities:
+          - stadium_location: Greenfield Courts
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Elena Vasquez
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: ask_another
+      - action: utter_ask_another
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: football
+      - intent: inform_location
+        entities:
+          - stadium_location: Central Park Stadium
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Jay Okon
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: goodbye
+      - action: utter_goodbye

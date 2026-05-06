@@ -1,0 +1,132 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - hello
+      - hi there
+      - hey
+      - good morning
+      - good afternoon
+      - hi bot
+      - howdy
+      - what's up
+      - greetings
+      - hey there
+
+  - intent: goodbye
+    examples: |
+      - bye
+      - goodbye
+      - see you later
+      - thanks, bye
+      - that's all, thanks
+      - I'm done
+      - quit
+      - exit
+      - cheers
+      - talk later
+
+  - intent: ask_result
+    examples: |
+      - what was the result?
+      - can you give me the match result?
+      - I want to know the score
+      - tell me the final score
+      - what happened in the match?
+      - show me the result
+      - how did the game end?
+      - what was the outcome?
+      - I'm looking for match results
+      - give me the game score please
+
+  - intent: inform_sport
+    examples: |
+      - it was a [football](sport_type) match
+      - the sport is [basketball](sport_type)
+      - I'm asking about [tennis](sport_type)
+      - it's a [football](sport_type) game
+      - [basketball](sport_type)
+      - [tennis](sport_type)
+      - it was [football](sport_type)
+      - the match was [basketball](sport_type)
+      - [football](sport_type) please
+      - for [tennis](sport_type)
+
+  - intent: inform_location
+    examples: |
+      - it was at [Riverside Arena](stadium_location)
+      - the stadium is [Central Park Stadium](stadium_location)
+      - played at [Northside Dome](stadium_location)
+      - [Lakefront Arena](stadium_location)
+      - the venue was [Greenfield Courts](stadium_location)
+      - held at [Sunset Club](stadium_location)
+      - [Riverside Arena](stadium_location) was the venue
+      - at [Central Park Stadium](stadium_location)
+      - [Northside Dome](stadium_location)
+      - the match was in [Lakefront Arena](stadium_location)
+
+  - intent: inform_scorer
+    examples: |
+      - the scorer was [Marco Levi](scorer_name)
+      - [Jay Okon](scorer_name) scored
+      - I'm looking for [Dana Reeves](scorer_name)
+      - [Sam Patel](scorer_name)
+      - [Elena Vasquez](scorer_name) was the player
+      - the player is [Finn Brauer](scorer_name)
+      - [Marco Levi](scorer_name)
+      - scored by [Jay Okon](scorer_name)
+      - [Dana Reeves](scorer_name) played
+      - key player was [Elena Vasquez](scorer_name)
+
+  - intent: inform_tournament
+    examples: |
+      - it was the [City Cup](tournament_name)
+      - the tournament is [Premier League](tournament_name)
+      - in the [National Basketball League](tournament_name)
+      - [Spring Open](tournament_name)
+      - during the [Winter Championship](tournament_name)
+      - [City Cup](tournament_name) match
+      - it's from [Premier League](tournament_name)
+      - the [City Basketball Cup](tournament_name)
+      - part of the [Spring Open](tournament_name)
+      - [National Basketball League](tournament_name) game
+
+  - intent: inform_date
+    examples: |
+      - it was [yesterday](match_date)
+      - the match was on [last Saturday](match_date)
+      - played on [March 15th](match_date)
+      - [last week](match_date)
+      - the game was [two days ago](match_date)
+      - on [Friday](match_date)
+      - it happened [last Sunday](match_date)
+      - [March 22nd](match_date)
+      - the date was [last Thursday](match_date)
+      - it was [this weekend](match_date)
+
+  - intent: ask_another
+    examples: |
+      - can I ask about another match?
+      - I want to check another result
+      - let me try a different match
+      - search for another game
+      - what about a different match?
+      - look up another result
+      - check one more game
+      - yes, another one please
+      - I have another query
+      - can we do another search?
+
+  - intent: out_of_scope
+    examples: |
+      - what is the weather today?
+      - tell me a joke
+      - who won the election?
+      - what time is it?
+      - can you book a ticket?
+      - I need help with my homework
+      - what is the stock price?
+      - play some music
+      - translate this sentence
+      - order me a pizza
