@@ -37,6 +37,35 @@ rasa shell
 
 ---
 
+## Web UI (Streamlit)
+
+A Streamlit app provides a chat interface alongside a side panel showing the
+detected intent, extracted entities, and current slot values — useful for
+demos, screenshots, and presentations.
+
+Open three terminals inside the `sports_chatbot/` directory.
+
+**Terminal 1 — Action server:**
+```bash
+rasa run actions
+```
+
+**Terminal 2 — Rasa HTTP server:**
+```bash
+rasa run --enable-api --cors "*"
+```
+`--enable-api` exposes `/model/parse` and the conversation tracker endpoint
+that the UI uses for the side panel. `--cors "*"` allows the browser-side
+Streamlit app to call them.
+
+**Terminal 3 — Streamlit UI:**
+```bash
+streamlit run streamlit_app.py
+```
+Then open http://localhost:8501.
+
+---
+
 ## Example Conversations
 
 ### 1. Happy path (all slots provided upfront)

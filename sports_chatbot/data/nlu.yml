@@ -13,6 +13,10 @@ nlu:
       - what's up
       - greetings
       - hey there
+      - good evening
+      - hiya
+      - yo
+      - hello bot, are you there?
 
   - intent: goodbye
     examples: |
@@ -26,6 +30,10 @@ nlu:
       - exit
       - cheers
       - talk later
+      - catch you later
+      - that will be all
+      - I am leaving now
+      - take care, bye
 
   - intent: ask_result
     examples: |
@@ -39,6 +47,10 @@ nlu:
       - what was the outcome?
       - I'm looking for match results
       - give me the game score please
+      - could you look up a match result for me
+      - I need the result of a recent game
+      - find me the score of a match
+      - help me check a game's result
 
   - intent: inform_sport
     examples: |
@@ -52,6 +64,10 @@ nlu:
       - the match was [basketball](sport_type)
       - [football](sport_type) please
       - for [tennis](sport_type)
+      - the game type is [basketball](sport_type)
+      - I'd like to ask about [football](sport_type)
+      - it's [tennis](sport_type) actually
+      - let's go with [football](sport_type)
 
   - intent: inform_location
     examples: |
@@ -65,6 +81,10 @@ nlu:
       - at [Central Park Stadium](stadium_location)
       - [Northside Dome](stadium_location)
       - the match was in [Lakefront Arena](stadium_location)
+      - they played at [Sunset Club](stadium_location)
+      - it took place in [Greenfield Courts](stadium_location)
+      - the location is [Central Park Stadium](stadium_location)
+      - venue was [Northside Dome](stadium_location)
 
   - intent: inform_scorer
     examples: |
@@ -78,6 +98,10 @@ nlu:
       - scored by [Jay Okon](scorer_name)
       - [Dana Reeves](scorer_name) played
       - key player was [Elena Vasquez](scorer_name)
+      - the main scorer is [Sam Patel](scorer_name)
+      - look up [Finn Brauer](scorer_name) please
+      - it should be [Marco Levi](scorer_name)
+      - [Jay Okon](scorer_name) is the one I want
 
   - intent: inform_tournament
     examples: |
@@ -91,6 +115,10 @@ nlu:
       - the [City Basketball Cup](tournament_name)
       - part of the [Spring Open](tournament_name)
       - [National Basketball League](tournament_name) game
+      - tournament name is [Winter Championship](tournament_name)
+      - it was during the [City Cup](tournament_name)
+      - played in the [Premier League](tournament_name)
+      - this was the [Spring Open](tournament_name) event
 
   - intent: inform_date
     examples: |
@@ -104,6 +132,10 @@ nlu:
       - [March 22nd](match_date)
       - the date was [last Thursday](match_date)
       - it was [this weekend](match_date)
+      - that took place [last Monday](match_date)
+      - the match date was [April 3rd](match_date)
+      - around [three days ago](match_date)
+      - sometime [last weekend](match_date)
 
   - intent: ask_another
     examples: |
@@ -117,6 +149,10 @@ nlu:
       - yes, another one please
       - I have another query
       - can we do another search?
+      - one more lookup please
+      - I'd like to try another match
+      - do another search for me
+      - let's check a different game
 
   - intent: out_of_scope
     examples: |
@@ -130,3 +166,7 @@ nlu:
       - play some music
       - translate this sentence
       - order me a pizza
+      - what's the capital of France?
+      - can you write a poem for me?
+      - set an alarm for 7 am
+      - recommend a movie to watch

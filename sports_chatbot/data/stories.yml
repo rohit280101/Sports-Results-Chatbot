@@ -76,3 +76,66 @@ stories:
       - action: action_fetch_result
       - intent: goodbye
       - action: utter_goodbye
+
+  - story: full upfront path - user provides all five slots including tournament and date
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: basketball
+      - intent: inform_location
+        entities:
+          - stadium_location: Lakefront Arena
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Sam Patel
+      - intent: inform_tournament
+        entities:
+          - tournament_name: National Basketball League
+      - intent: inform_date
+        entities:
+          - match_date: last Saturday
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: another result then goodbye
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: football
+      - intent: inform_location
+        entities:
+          - stadium_location: Sunset Club
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Finn Brauer
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: ask_another
+      - action: utter_ask_another
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: tennis
+      - intent: inform_location
+        entities:
+          - stadium_location: Greenfield Courts
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Elena Vasquez
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: goodbye
+      - action: utter_goodbye
