@@ -1,0 +1,79 @@
+[
+  {
+    "text": "good day",
+    "entities": [],
+    "predicted_entities": [
+      {
+        "entity": "match_date",
+        "start": 5,
+        "end": 8,
+        "confidence_entity": 0.539860188961029,
+        "value": "day",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "looking for Dana Reeves stats",
+    "entities": [
+      {
+        "start": 12,
+        "end": 23,
+        "value": "Dana Reeves",
+        "entity": "scorer_name"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "scorer_name",
+        "start": 12,
+        "end": 29,
+        "confidence_entity": 0.6354479789733887,
+        "value": "Dana Reeves stats",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "happened four days ago",
+    "entities": [
+      {
+        "start": 9,
+        "end": 22,
+        "value": "four days ago",
+        "entity": "match_date"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "match_date",
+        "start": 14,
+        "end": 22,
+        "confidence_entity": 0.9972770810127258,
+        "value": "days ago",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  },
+  {
+    "text": "the match was last night",
+    "entities": [
+      {
+        "start": 14,
+        "end": 24,
+        "value": "last night",
+        "entity": "match_date"
+      }
+    ],
+    "predicted_entities": [
+      {
+        "entity": "match_date",
+        "start": 14,
+        "end": 18,
+        "confidence_entity": 0.9993630051612854,
+        "value": "last",
+        "extractor": "DIETClassifier"
+      }
+    ]
+  }
+]

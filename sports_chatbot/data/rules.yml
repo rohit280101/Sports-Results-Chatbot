@@ -20,6 +20,15 @@ rules:
       - intent: out_of_scope
       - action: utter_out_of_scope
 
+  - rule: handle out of scope while form is active
+    condition:
+      - active_loop: result_form
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope
+      - action: action_reset_slots
+      - active_loop: null
+
   - rule: fallback for low confidence predictions
     steps:
       - intent: nlu_fallback
@@ -41,3 +50,20 @@ rules:
       - action: utter_ask_another
       - action: result_form
       - active_loop: result_form
+
+  - rule: activate form when user mentions sport without asking result first
+    condition:
+      - active_loop: null
+    steps:
+      - intent: inform_sport
+      - action: result_form
+      - active_loop: result_form
+
+  - rule: activate form when user mentions location without asking result first
+    condition:
+      - active_loop: null
+    steps:
+      - intent: inform_location
+      - action: result_form
+      - active_loop: result_form
+

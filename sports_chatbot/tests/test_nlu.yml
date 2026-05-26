@@ -1,0 +1,82 @@
+version: "3.1"
+
+nlu:
+  - intent: greet
+    examples: |
+      - morning!
+      - hey, how's it going?
+      - hi, I need some help
+      - hello there
+      - good day
+
+  - intent: goodbye
+    examples: |
+      - see ya
+      - I'm finished here
+      - done for now
+      - alright, I'll go now
+      - gotta go, thanks
+
+  - intent: ask_result
+    examples: |
+      - I'd like to see the match score
+      - pull up the game results
+      - what's the scoreline?
+      - can you fetch the sports result?
+      - I need to know who won
+
+  - intent: inform_sport
+    examples: |
+      - I want [football](sport_type) results
+      - the game was [tennis](sport_type)
+      - talking about [basketball](sport_type) here
+      - [football](sport_type) is the sport
+      - looking into [tennis](sport_type)
+
+  - intent: inform_location
+    examples: |
+      - the game was at [Riverside Arena](stadium_location)
+      - [Lakefront Arena](stadium_location) hosted it
+      - held in [Northside Dome](stadium_location)
+      - [Sunset Club](stadium_location) was the place
+      - it was in [Greenfield Courts](stadium_location)
+
+  - intent: inform_scorer
+    examples: |
+      - player name is [Sam Patel](scorer_name)
+      - [Elena Vasquez](scorer_name) is who I mean
+      - the athlete was [Marco Levi](scorer_name)
+      - [Finn Brauer](scorer_name) is the one
+      - looking for [Dana Reeves](scorer_name) stats
+
+  - intent: inform_tournament
+    examples: |
+      - competition was [City Cup](tournament_name)
+      - the [Winter Championship](tournament_name) match
+      - [Spring Open](tournament_name) game
+      - from the [City Basketball Cup](tournament_name)
+      - it's a [National Basketball League](tournament_name) fixture
+
+  - intent: inform_date
+    examples: |
+      - it was [last Tuesday](match_date)
+      - the date was [April 10th](match_date)
+      - happened [four days ago](match_date)
+      - on [last Wednesday](match_date)
+      - the match was [last night](match_date)
+
+  - intent: ask_another
+    examples: |
+      - I've got one more match to look up
+      - run another query please
+      - try finding a different result
+      - want to search once more
+      - another one for me
+
+  - intent: out_of_scope
+    examples: |
+      - find me a good recipe
+      - what movies are showing tonight?
+      - how do I fix my wifi?
+      - can you help me write an email?
+      - what is the exchange rate?

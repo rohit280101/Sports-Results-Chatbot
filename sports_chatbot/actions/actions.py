@@ -3,6 +3,7 @@ import os
 from typing import Any, Text, Dict, List
 
 from rasa_sdk import Action, Tracker
+from rasa_sdk.events import SlotSet
 from rasa_sdk.executor import CollectingDispatcher
 
 
@@ -75,3 +76,24 @@ class ActionFetchResult(Action):
 
         # Return empty list — no slot events to set after this action
         return []
+
+
+class ActionResetSlots(Action):
+    """Clears all form slots so a new query starts clean after an interruption."""
+
+    def name(self) -> Text:
+        return "action_reset_slots"
+
+    def run(
+        self,
+        dispatcher: CollectingDispatcher,
+        tracker: Tracker,
+        domain: Dict[Text, Any],
+    ) -> List[Dict[Text, Any]]:
+        return [
+            SlotSet("sport_type", None),
+            SlotSet("stadium_location", None),
+            SlotSet("scorer_name", None),
+            SlotSet("tournament_name", None),
+            SlotSet("match_date", None),
+        ]

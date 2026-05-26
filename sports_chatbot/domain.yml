@@ -91,6 +91,7 @@ responses:
 
 actions:
   - action_fetch_result
+  - action_reset_slots
 
 session_config:
   session_expiration_time: 60

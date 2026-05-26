@@ -1,0 +1,83 @@
+version: "3.1"
+
+stories:
+  - story: test - happy path with football and Sam Patel
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: football
+      - intent: inform_location
+        entities:
+          - stadium_location: Lakefront Arena
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Sam Patel
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: test - slot filling path with tennis
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: tennis
+      - intent: inform_location
+        entities:
+          - stadium_location: Sunset Club
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Elena Vasquez
+      - active_loop: null
+      - action: action_fetch_result
+
+  - story: test - follow-up query with basketball
+    steps:
+      - intent: greet
+      - action: utter_greet
+      - intent: ask_result
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: basketball
+      - intent: inform_location
+        entities:
+          - stadium_location: Northside Dome
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Jay Okon
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: ask_another
+      - action: utter_ask_another
+      - action: result_form
+      - active_loop: result_form
+      - intent: inform_sport
+        entities:
+          - sport_type: football
+      - intent: inform_location
+        entities:
+          - stadium_location: Riverside Arena
+      - intent: inform_scorer
+        entities:
+          - scorer_name: Marco Levi
+      - active_loop: null
+      - action: action_fetch_result
+      - intent: goodbye
+      - action: utter_goodbye
+
+  - story: test - out of scope intent triggers utter_out_of_scope
+    steps:
+      - intent: out_of_scope
+      - action: utter_out_of_scope

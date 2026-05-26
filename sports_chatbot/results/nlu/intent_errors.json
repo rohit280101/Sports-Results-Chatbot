@@ -1,0 +1,50 @@
+[
+  {
+    "text": "hi, I need some help",
+    "intent": "greet",
+    "intent_prediction": {
+      "name": "out_of_scope",
+      "confidence": 0.5422852039337158
+    }
+  },
+  {
+    "text": "I'm finished here",
+    "intent": "goodbye",
+    "intent_prediction": {
+      "name": "greet",
+      "confidence": 0.9004954099655151
+    }
+  },
+  {
+    "text": "I need to know who won",
+    "intent": "ask_result",
+    "intent_prediction": {
+      "name": "out_of_scope",
+      "confidence": 0.9436184763908386
+    }
+  },
+  {
+    "text": "find me a good recipe",
+    "intent": "out_of_scope",
+    "intent_prediction": {
+      "name": "ask_result",
+      "confidence": 0.9840211272239685
+    }
+  },
+  {
+    "text": "what movies are showing tonight?",
+    "intent": "out_of_scope",
+    "intent_prediction": {
+      "name": "greet",
+      "confidence": 0.7462115287780762
+    }
+  },
+  {
+    "text": "how do I fix my wifi?",
+    "intent": "out_of_scope",
+    "intent_prediction": {
+      "name": "ask_result",
+      "confidence": 0.4851749539375305
+    }
+  }
+]
